@@ -1,0 +1,24 @@
+{
+  "name": "cls",
+  "version": "1.0.0",
+  "description": "This is jenkin file # Playwrighte_Jenkins",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Adeelkhan775/Playwrighte_Jenkins.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Adeelkhan775/Playwrighte_Jenkins/issues"
+  },
+  "homepage": "https://github.com/Adeelkhan775/Playwrighte_Jenkins#readme",
+  "dependencies": {
+    "playwright": "^1.58.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  }
+}
